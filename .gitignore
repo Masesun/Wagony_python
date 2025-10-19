@@ -1,0 +1,14 @@
+# Pliki wygenerowane (aplikacja i raport)
+wagony.exe
+raport.html
+
+# Archiwa
+*.rar
+*.zip
+
+# Folder z danymi wyjściowymi
+out/
+
+# Standardowe pliki Pythonowe do ignorowania
+__pycache__/
+*.pyc
